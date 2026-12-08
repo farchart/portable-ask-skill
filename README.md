@@ -28,9 +28,19 @@ Ask Mode never edits files, applies patches, installs dependencies, changes Git,
 
 The skill is an instruction-level boundary. For a technical read-only boundary, also run Codex with its read-only permission or sandbox setting.
 
-## Installation
+## Installation from GitHub
 
-Install the `ask` folder in a user-level Codex skills directory. The exact directory depends on the Codex surface and version. The current Windows setup used for development is:
+The recommended installation path is to ask Codex's built-in installer to fetch this repository:
+
+```text
+$skill-installer Install the Codex skill from https://github.com/farchart/portable-ask-skill and place it under the skill name ask.
+```
+
+The installer copies the skill into the user-level Codex skills directory. Restart Codex if `$ask` does not appear afterward.
+
+## Manual installation
+
+If the installer is unavailable, install the `ask` folder in a user-level Codex skills directory. The exact directory depends on the Codex surface and version. The current Windows setup used for development is:
 
 ```text
 C:\Users\<user>\.codex\skills\ask
